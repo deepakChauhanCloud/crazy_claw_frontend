@@ -1,0 +1,146 @@
+.loading-bar {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: -10rem; /* mt-6 */
+  height: 1.25rem; /* h-5 */
+  max-width: 240px; /* max-w-[240px] */
+  border-radius: 9999px; /* rounded-full */
+
+  padding: 3px;
+  border: 3px solid rgb(235 143 114);
+  background-color: rgb(179 10 32);
+}
+
+/* ============================= */
+/* INNER WRAPPER */
+/* ============================= */
+.loading-bar-inner {
+  width: 100%;
+  height: 100%;
+}
+
+/* ============================= */
+/* ACTUAL PROGRESS BAR */
+/* ============================= */
+.progress-bar {
+  position: relative;
+  z-index: 10;
+
+  height: 100%;
+  width: 0%;
+  border-radius: 9999px;
+  overflow: hidden;
+
+  background-image: radial-gradient(
+      107.08% 85.59% at 86.3% 87.5%,
+      rgba(255, 255, 220, 0.23) 0%,
+      rgba(0, 0, 0, 0) 86.18%
+    ),
+    radial-gradient(
+      83.94% 83.94% at 26.39% 20.83%,
+      rgba(255, 255, 255, 0.41) 0%,
+      rgba(255, 255, 255, 0) 69.79%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(90deg, #fde933 2.25%, #ffffdc 67.49%);
+  transition: width 0.5s ease;
+}
+
+/* ============================= */
+/* STRIPED ANIMATION OVERLAY */
+/* ============================= */
+.progress-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.2) 25%,
+    transparent 25%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.2) 75%,
+    transparent 75%,
+    transparent
+  );
+
+  background-size: 24px 24px;
+  animation: progress-bar-animate 1s linear infinite;
+}
+
+/* ============================= */
+/* KEYFRAMES */
+/* ============================= */
+@keyframes progress-bar-animate {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 1px 24px;
+  }
+}
+.Loading-globle {
+  position: absolute; /* absolute */
+  left: 0; /* left-0 */
+  top: 0; /* top-0 */
+  width: 100%; /* w-full */
+  height: 100%; /* h-full */
+  z-index: -1; /* z-[-1] */
+  background-color: black; /* bg-black */
+  object-fit: cover; /* object-cover */
+}
+.my-element {
+  pointer-events: none; /* pointer-events-none */
+  margin-left: auto;
+  margin-right: auto;
+  width: 360px; /* w-[360px] */
+}
+.logoloading {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* flex-direction: column; */
+}
+.glowIcon {
+  position: absolute; /* absolute */
+  left: 50%; /* left-1/2 */
+  top: 1rem; /* top-4 */
+  height: auto; /* h-auto */
+  width: 8.5rem; /* w-18 */
+  transform: translateX(-50%); /* -translate-x-1/2 */
+}
+@media (min-width: 1024px) {
+  .glowIcon {
+    top: 1.5rem; /* desktop:top-6 */
+  }
+  .loading-bar {
+    height: 26px; /* desktop:h-[26px] */
+    max-width: 20rem;
+  }
+}
+
+/* Tablet breakpoint (min-width 768px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .glowIcon {
+    top: 1.25rem; /* tablet:top-5 */
+  }
+}
+
+/* Tablet breakpoint */
+@media (min-width: 768px) {
+  .my-element {
+    width: auto; /* tablet:w-auto */
+  }
+}
+@media (max-width: 640px) {
+  .Loading-globle {
+    top: 0; /* phone:top-0 */
+    height: 100%; /* phone:h-full */
+  }
+  .glowIcon {
+    width: 6.25rem; /* phone:w-25 */
+  }
+}
