@@ -3,6 +3,7 @@ import "./home.css";
 import Header from "../ui/header.tsx/Header";
 import { svgIcon } from "../../utils/svgSection";
 import { icon } from "../../utils/icon";
+import BetsBox from "../ui/betsBox/BetsBox";
 const Home = () => {
   return (
     <div className="home-main-section">
@@ -21,138 +22,135 @@ const Home = () => {
             className="videosection"
           />
           <div className="pointerevent-section-footer"></div>
-          <div className="bet-section-main">
-            <div className="makebet-text">
-              <div className="font-makebet">make your bets</div>
-            </div>
-            <div className="bet-box-section-main">
-              {/* left box main */}
-              <div className="left-right-box-section">
-                <div className="four-box-router">
-                  <button className="btn-base"> {svgIcon.routerBox}</button>
-                </div>
-                {/* box1 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin left-top">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-black">
-                    <div className="number-one-main">
-                      <img src={icon.oneIcon} alt="" />
-                    </div>
-                  </div>
-                </div>
-                {/* box2 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin right-top">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-light-blue">
-                    <div className="number-one-main">
-                      <img src={icon.twoIcon} alt="" />
-                    </div>
-                  </div>
-                </div>
-                {/* box3 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin left-bottom">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-purple">
-                    <div className="number-one-main">
-                      <img src={icon.fiveIcon} alt="" />
-                    </div>
-                  </div>
-                </div>
-                {/* box4 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin right-bottom">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-orange">
-                    <div className="number-one-main">
-                      <img src={icon.sixIcon} alt="" />
-                    </div>
-                  </div>
-                </div>
+          <BetsBox />
+          {/* round menusection */}
+          <div className="roote-section"></div>
+          <div className="menu-top-main">
+            <div className="menubar-section">
+              <div className="menu-bar">
+                <div className="btn-menu">{svgIcon.menubaricon}</div>
+                <div className="bit-jo-ui"></div>
               </div>
-              {/* right box main */}
-              <div className="left-right-box-section">
-                <div className="four-box-router">
-                  <button className="btn-base"> {svgIcon.routerBox}</button>
-                </div>
-                {/* box5 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin left-top">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-pink">
-                    <div className="number-one-main">
-                      {svgIcon.boxfivebg}
-                      <img src={icon.ballspin} alt="" className="ingcleanbox" />
+            </div>
+            {/* round history */}
+            <div className="header-round-iii">
+              <div className="round-history-section">
+                <div className="roundData">
+                  <div className="round-inside-data bg-sector-blue">
+                    <div className="cstm-position-center">
+                      <img src={icon.PIcon} alt="" className="pIcon" />
                     </div>
-                  </div>
-                </div>
-                {/* box6 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin right-top">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-blue ">
-                    <div className="number-one-main">
+                    <div className="bg-p-round">
                       {svgIcon.boxsixbg}
-                      <img
-                        src={icon.plinkospin}
-                        alt=""
-                        className="ingcleanbox"
-                      />
-                    </div>
-                  </div>
-                </div>
-                {/* box7 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin left-bottom">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-yellow">
-                    <div className="number-one-main">
-                      {svgIcon.boxsevenbg}
-                      <img
-                        src={icon.crashrells}
-                        alt=""
-                        className="ingcleanbox"
-                      />
-                    </div>
-                  </div>
-                </div>
-                {/* box8 */}
-                <div className="onebox-section-main">
-                  <div className="onebox-section-inside"></div>
-                  <div className="pointer-events-coin right-bottom">
-                    {svgIcon.coinBox}
-                  </div>
-                  <div className="box-section-bg bg-sector-green">
-                    <div className="number-one-main">
-                      {svgIcon.eightbg}
-                      <img
-                        src={icon.fortunewheels}
-                        alt=""
-                        className="ingcleanbox"
-                      />
+                      <div className="bg-sadow-section">
+                        <div className="font-value-roubnd">22</div>
+                        <div className="x-vlaue-round">x</div>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
+          {/* j */}
         </div>
+        {/* footer section */}
+        <div className="footer-main-section">
+          <div className="footer-section">
+            <div className="shadow-footer-main">
+              <div className="shadow-color"></div>
+            </div>
+          </div>
+          {/* bet place section */}
+          <div className="bet-footer-main">
+            <div className="footer-section-inside">
+              <div className="footer-indexes">
+                <div className="menu-sound-section-main">
+                  <div className="menu-sound-section">
+                    <div className="menu-footer">{svgIcon.menubarFooter}</div>
+                    <div className="sounaBar-footer">
+                      <div className="soun-bar">
+                        {svgIcon.soundOff}
+                        <div className="range-sound">
+                          <input
+                            type="range"
+                            min="0"
+                            max="1"
+                            step="0.1"
+                            className="input-progress-barsound"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                {/* totalebet */}
+                <div className="totale-bet-main">
+                  <h5 className="totalbet-font">Total Bet</h5>
+                  <div className="totalebet-data">
+                    <div className="totale-bet">amount 10.00</div>
+                  </div>
+                </div>
+                {/* place section play */}
+                <div className="bet-place-main-section">
+                  <div className="bet-section-inside-all">
+                    <button className="undo-delete-main">
+                      {svgIcon.undoIocn}
+                    </button>
+                    <div className="bet-amoutn-coin-main">
+                      <button className="coin-amount-btn">
+                        {svgIcon.zeroIndex}
+                        <div className="value-section-inside">10</div>
+                      </button>
+                      <div className="amout-value-coin-but">
+                        <span className="font-amout-soin">amount : 10.00</span>
+                      </div>
+                    </div>
+                    <button className="Play-btn-main">
+                      <div className="play-btn-img">
+                        <div className="font-play-btn">Play</div>
+                      </div>
+                    </button>
+                    {/* rightsection */}
+                    <button className="undo-delete-main">x2</button>
+                    <button className="undo-delete-main">
+                      {svgIcon.undoIocn}
+                    </button>
+                  </div>
+                </div>
+                {/* right blance-info */}
+                <div className="totale-bet-main">
+                  <h5 className="totalbet-font">Total Bet</h5>
+                  <div className="totalebet-data">
+                    <div className="totale-bet">amount 10.00</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {/*  media footer inside totale bet and amoutn */}
+            <div className="media-footer-bet-amoutn">
+              <div className="footer-items-betamout">
+                <div className="totalebet-media">
+                  <div>
+                    <div className="tot-font-medis">Total bet</div>
+                    <div className="total-amout-media">amount:10.00</div>
+                  </div>
+                </div>
+                <div className="test-footer-media"></div>
+                <div className="right-media-main">
+                  <div>
+                    <div className="blancde-test-media">Balance</div>
+                    <div className="blance-amoutn-media">amount:20.00</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        {/* right-section-main */}
+      </div>
+      <div className="right-section-bg-img">
+        <div className="Line-right-bg"></div>
       </div>
     </div>
   );

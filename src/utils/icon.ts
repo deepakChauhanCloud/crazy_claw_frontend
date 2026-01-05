@@ -13,6 +13,8 @@ import ballspin from "../assets/sector_ball_spin-4911a292.webp";
 import plinkospin from "../assets/sector_plinko-39d8ad05.webp";
 import crashrells from "../assets/sector_cash_reels-745e0c25.webp";
 import fortunewheels from "../assets/sector_fortune_wheel-258d1c1d.webp";
+import PIcon from "../assets/pIcon.webp";
+import bgrighticon from "../assets/bg_main_right-139666f2.webp";
 
 export type IconAssets = {
   [key: string]: string;
@@ -34,4 +36,6 @@ export const icon: IconAssets = {
   plinkospin,
   crashrells,
   fortunewheels,
+  PIcon,
+  bgrighticon,
 };

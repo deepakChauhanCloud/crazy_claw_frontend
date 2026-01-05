@@ -2,6 +2,9 @@
   top: 0.375rem;
   height: 1.75rem;
 }
+.sounoffon {
+  opacity: 0.5;
+}
 @media (min-width: 1420px) {
   .coinsection-box {
     width: 2rem;
